@@ -15492,10 +15492,10 @@ using System.Collections.Generic;
 public class Script
 {
  static String SkinName = "Ares";
- static String SourceFilePath = Path.Combine(MpeInstaller.TransformInRealPath("%Skin%"), SkinName);
- static String BackupPath = Path.Combine(MpeInstaller.TransformInRealPath("%Config%"), "BackupSkin", SkinName);
+ static String SourceFilePath = Path.Combine(MpeCore.MpeInstaller.TransformInRealPath("%Skin%"), SkinName);
+ static String BackupPath = Path.Combine(MpeCore.MpeInstaller.TransformInRealPath("%Config%"), "BackupSkin", SkinName);
 
-    public static void Main(PackageClass packageClass, UnInstallItem item)
+  public static void Main(PackageClass packageClass, UnInstallItem item)
   {
     DirectoryInfo src = new DirectoryInfo(SourceFilePath);
     DirectoryInfo dst = new DirectoryInfo(BackupPath);
@@ -15658,7 +15658,7 @@ public class Script
       <Revision>0</Revision>
     </Version>
     <ExtensionDescription>Ares Theme for Titan skin</ExtensionDescription>
-    <VersionDescription>Update from MP</VersionDescription>
+    <VersionDescription>Ready for 1.39 Release</VersionDescription>
     <DevelopmentStatus>Stable</DevelopmentStatus>
     <OnlineLocation>https://www.team-mediaportal.com/index.php?option=com_mtree&amp;task=att_download&amp;link_id=363&amp;cf_id=24</OnlineLocation>
     <ReleaseDate>2023-05-14T22:07:42</ReleaseDate>
