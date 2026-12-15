@@ -207,7 +207,7 @@
       <posY>21</posY>
       <width>450</width>
       <height>90</height>
-      <texture>volume_back.png</texture>
+      <texture>osd_backd.png</texture>
       <colordiffuse>ffffffff</colordiffuse>
       <visible>control.isVisible(501)+!control.isVisible(500)</visible>
     </control>
@@ -230,7 +230,7 @@
       <posY>21</posY>
       <width>450</width>
       <height>90</height>
-      <texture>volumelevel.png</texture>
+      <texture>volume.states.png</texture>
       <colordiffuse>ffffffff</colordiffuse>
       <visible>control.isVisible(501)+!control.isVisible(500)</visible>
     </control>

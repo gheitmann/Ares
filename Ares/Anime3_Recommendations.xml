@@ -89,7 +89,7 @@
 		<posY>-50</posY>
 		<width>385</width>
 		<height>58</height>
-		<texture>button-nofocus.png</texture>
+		<texture>button_nofocus.png</texture>
 		<visible>false</visible>
 	  </control>
 	  

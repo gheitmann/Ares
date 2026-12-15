@@ -285,7 +285,7 @@
       <width>640</width>
       <height>50</height>
       <label>-</label>
-      <texturebg>osd_progress_background.png</texturebg>
+      <texturebg>osd_progress_back.png</texturebg>
       <onlymidtexture>yes</onlymidtexture>
       <midwidth>640</midwidth>
       <midheight>5</midheight>
@@ -328,7 +328,7 @@
       <width>640</width>
       <height>5</height>
       <label>-</label>
-      <texturebg>osd_progress_background.png</texturebg>
+      <texturebg>osd_progress_back.png</texturebg>
       <onlymidtexture>yes</onlymidtexture>
       <midwidth>640</midwidth>
       <midheight>5</midheight>

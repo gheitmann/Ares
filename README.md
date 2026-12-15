@@ -1,1 +1,54 @@
-# Ares-for-MP1
+# Ares for MediaPortal 1.39
+
+Ares is a skin for MediaPortal with a tile based BasicHome (TV Guide, Moving
+Pictures, TV Shows, Music, Recorded TV tiles), multiple themes (default, Apollo,
+...) and its own process plugin **AresPlugin**, which builds the plugin tile list
+from the tile images and provides a "latest movie news" feed property.
+
+This repository is an **unofficial MediaPortal 1.39 port/fix** of the Ares skin
+(`Mediaportal-Plugin-Team/Ares`, HEAD `3182ca4` "Ready for 1.39 Release",
+author Wizard123).
+
+## Version and package
+
+| Item | Value |
+|---|---|
+| Version | **1.4.0.999** (upstream skin 1.4.0.0, theme default) |
+| Package | `dist/Ares-1.4.0.999-MP139.mpe1` - 2186 payload files, 92.9 MB |
+| Skin | `%Skin%\Ares` (439 XML, 1720 images, themes, sounds) |
+| Plugin | `%Plugins%\process\AresPlugin.dll` - AnyCPU, rebuilt |
+| Fonts | `%Fonts%\AvalonTypeLight.ttf`, `HELN.TTF`, `HindVadodara-SemiBold.ttf`, `MediaPortalDefault.ttf` |
+| Tool | `%Base%\AresBackupRestore.exe` |
+
+## What the port changes
+
+- `fonts.xml`: 15 undefined font names added (AvalonType Light / Hind Vadodara
+  SemiBold aliases with matching heights).
+- 77 missing textures mapped to Ares artwork (buttons, dialogs, progress bars,
+  stars, toggles, playlist buttons, OSD symbols, page arrows) or dropped (`-`);
+  dead astronomie.de URLs removed.
+- Missing include `TVSeries.Overlay.xml` removed.
+- `AresPlugin`: hard-coded `C:\ProgramData\Team MediaPortal\MediaPortal\...` paths
+  replaced by `Config.GetFolder(Config.Dir.Skin / Log / Config)` + `Path.GetFullPath`
+  so the plugin also works when the MediaPortal data folder is not the default
+  (portable installs, custom data path); `Utils` reference added to the project.
+- Package from `Ares.xmp2` via `tools/xmp2_to_template.py`, `MpeIndex`,
+  `tools/package.py`: version 1.4.0.999, MediaPortal dependency 1.4.0.0 - 1.999
+  (warning only), LocalFileName paths relative to the packaging folder.
+
+## Verification
+
+| Check | Result |
+|---|---|
+| Static audit of `Ares\` against 1.39 | 439 XML, 1720 images, 0 images > 1920 px, 0 parse errors, 0 unknown fonts, 0 missing imports, 0 unresolved textures (before: 15 fonts, 77 textures, 1 include) |
+| Client x64 | `Main: Skin is Ares using theme default`, Basic Home renders (tiles TV Guide, MovingPictures, TVShows, Music, Recorded TV, power button, page dots), 0 `SKIN: Missing`; AresPlugin starts, writes `AresPlugin.log` and fills `#PluginTileList` in `PluginDefines.xml` |
+| Client x86 | same skin load, 0 `SKIN: Missing`, AresPlugin starts |
+| Before the plugin fix (x64) | `Unable to start plugin: AresPlugin.ImagePlugin exception: DirectoryNotFoundException ... C:\ProgramData\Team MediaPortal\MediaPortal\skin\Ares\media\btn\unfocus` |
+
+Note: the bundled movie-news RSS URI (`movieweb.com/rss/movie-news`) is dead -
+AresPlugin logs `Error pulling latest movie news from Movieweb.com.` (own log
+file), all other functions work. With LatestMediaHandler enabled but an empty
+library the BasicHome tile info shows the raw `#latestMediaHandler.*` token
+(test-data gap, not a skin defect).
+
+Origin and licence: see `NOTICE.md`.

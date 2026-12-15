@@ -103,7 +103,7 @@
 		<import>SubCentral.Search.xml</import>
 		<import>SubCentral.ModifySearch.xml</import>
 		<!-- TODO MS-->
-		<!--<import>TVSeries.Overlay.xml</import>-->
+		<!---->
 
 		<control>
 			<type>actiongroup</type>

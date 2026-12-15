@@ -157,7 +157,7 @@
       <posY>852</posY>
       <width>73</width>
       <height>73</height>
-      <texture>recording.png</texture>
+      <texture>recordingico.png</texture>
       <animation effect="zoom" start="100,100" end="110,110" time="500" condition="true" pulse="true">conditional</animation>
     </control>
     <control>

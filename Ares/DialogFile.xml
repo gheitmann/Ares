@@ -34,7 +34,7 @@
       <posX>549</posX>
       <posY>555</posY>
       <width>799</width>
-      <texture>osd_progress_background.png</texture>
+      <texture>osd_progress_back.png</texture>
     </control>
     <control>
       <description>progress control</description>
@@ -55,8 +55,8 @@
       <width>213</width>
       <height>55</height>
 	  <textYOff>3</textYOff>
-      <textureFocus>list_sub_focus.png</textureFocus>
-      <textureNoFocus>list_sub_nofocus.png</textureNoFocus>
+      <textureFocus>playlist_sub_focus.png</textureFocus>
+      <textureNoFocus>playlist_sub_nofocus.png</textureNoFocus>
 	  <textcolor>ffffffff</textcolor>
 	  <textcolorNoFocus>ff666666</textcolorNoFocus>
       <label>107</label>
@@ -76,8 +76,8 @@
       <width>213</width>
       <height>55</height>
       <textYOff>3</textYOff>
-      <textureFocus>list_sub_focus.png</textureFocus>
-      <textureNoFocus>list_sub_nofocus.png</textureNoFocus>
+      <textureFocus>playlist_sub_focus.png</textureFocus>
+      <textureNoFocus>playlist_sub_nofocus.png</textureNoFocus>
 	  <textcolor>ffffffff</textcolor>
 	  <textcolorNoFocus>ff666666</textcolorNoFocus>
       <label>106</label>
@@ -97,8 +97,8 @@
       <width>213</width>
       <height>55</height>
       <textYOff>3</textYOff>
-      <textureFocus>list_sub_focus.png</textureFocus>
-      <textureNoFocus>list_sub_nofocus.png</textureNoFocus>
+      <textureFocus>playlist_sub_focus.png</textureFocus>
+      <textureNoFocus>playlist_sub_nofocus.png</textureNoFocus>
 	  <textcolor>ffffffff</textcolor>
 	  <textcolorNoFocus>ff666666</textcolorNoFocus>
       <label>511</label>
@@ -118,8 +118,8 @@
       <width>213</width>
       <height>55</height>
       <textYOff>3</textYOff>
-      <textureFocus>list_sub_focus.png</textureFocus>
-      <textureNoFocus>list_sub_nofocus.png</textureNoFocus>
+      <textureFocus>playlist_sub_focus.png</textureFocus>
+      <textureNoFocus>playlist_sub_nofocus.png</textureNoFocus>
 	  <textcolor>ffffffff</textcolor>
 	  <textcolorNoFocus>ff666666</textcolorNoFocus>
       <label>512</label>
@@ -139,8 +139,8 @@
       <width>213</width>
       <height>55</height>
       <textYOff>3</textYOff>
-      <textureFocus>list_sub_focus.png</textureFocus>
-      <textureNoFocus>list_sub_nofocus.png</textureNoFocus>
+      <textureFocus>playlist_sub_focus.png</textureFocus>
+      <textureNoFocus>playlist_sub_nofocus.png</textureNoFocus>
 	  <textcolor>ffffffff</textcolor>
 	  <textcolorNoFocus>ff666666</textcolorNoFocus>
       <label>510</label>

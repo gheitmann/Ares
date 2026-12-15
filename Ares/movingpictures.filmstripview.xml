@@ -37,7 +37,7 @@ This file should contain the list view
 		  <posY>920</posY>
 		  <width>40</width>
 		  <height>30</height>
-		  <texture>unwatched_icon.png</texture>
+		  <texture>tvseries_UnWatched.png</texture>
 		  <visible>facadeview.filmstrip+control.isvisible(50)+!control.isvisible(9)+control.hasthumb(61)</visible>
 			<animation effect="fade" time="250">WindowClose</animation>
 		</control>

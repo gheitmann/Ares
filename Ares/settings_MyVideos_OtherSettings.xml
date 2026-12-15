@@ -15,7 +15,7 @@
       <posY>180</posY>
       <height>705</height>
       <width>1170</width>
-      <texture>backslide2.png</texture>
+      <texture>context_background.png</texture>
       <colordiffuse>aaffffff</colordiffuse>
     </control>
 		<control>
@@ -97,4 +97,5 @@
 				</control>
 	</controls>
 </window>
-
+
+

@@ -185,7 +185,7 @@
 					<description>Scan Drop Folder(s)</description>
 					<type>button</type>
 					<id>9</id>
-					<textureFocus>hiddenmenu_item_selected.png</textureFocus>
+					<textureFocus>general_overlay_selecteditem.png</textureFocus>
 		            <textureFocus>btn_list_blue2.png</textureFocus>
                     <textureNoFocus></textureNoFocus>
 		            <textYOff>3</textYOff>

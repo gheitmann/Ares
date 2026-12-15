@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>87287</id>
   <defaultcontrol>50</defaultcontrol>
@@ -41,7 +41,7 @@
       <buttonwidth>105</buttonwidth>
       <buttonheight>720</buttonheight>
       <textureFocus>-</textureFocus>
-      <textureNoFocus>Action_nofocus.png</textureNoFocus>
+      <textureNoFocus>button_nofocus.png</textureNoFocus>
       <width>274</width>
       <height>900</height>
       <dimColor>00ffffff</dimColor>
@@ -59,7 +59,7 @@
         <posY>78</posY>
         <width>373</width>
         <height>591</height>
-        <texture>Backslide.png</texture>
+        <texture>context_background.png</texture>
         <colorDiffuse>ffffffff</colorDiffuse>
         <visible>!Control.HasFocus(50)</visible>
         <animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>

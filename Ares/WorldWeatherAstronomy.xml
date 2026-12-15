@@ -24,7 +24,7 @@
       <posY>120</posY>
       <width>960</width>
       <height>960</height>
-      <texture>http://www.astronomie.de/Images/Himmelaktuell/obssky1.gif</texture>
+      <texture>-</texture>
       <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
     </control>
     <control>
@@ -35,7 +35,7 @@
       <posY>120</posY>
       <width>960</width>
       <height>960</height>
-      <texture>http://www.astronomie.de/Images/Himmelaktuell/obssky1b.gif</texture>
+      <texture>-</texture>
       <visible>string.equals(#WorldWeather.View,Astronomy)</visible>
     </control>
     <control>

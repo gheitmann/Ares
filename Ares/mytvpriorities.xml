@@ -21,7 +21,7 @@
       <id>1</id>
       <posX>159</posX>
       <posY>18</posY>
-      <texture>television_logo.png</texture>
+      <texture>-</texture>
       
       
     </control>
@@ -30,7 +30,7 @@
       <id>1</id>
       <posX>90</posX>
       <posY>30</posY>
-      <texture>television_logo.png</texture>
+      <texture>-</texture>
       
       
     </control>
@@ -131,8 +131,8 @@
         <spinPosY>783</spinPosY>
         <itemWidth>93</itemWidth>
         <itemHeight>64</itemHeight>
-        <textureFocus>list_sub_focus.png</textureFocus>
-        <textureNoFocus>list_sub_nofocus.png</textureNoFocus>
+        <textureFocus>playlist_sub_focus.png</textureFocus>
+        <textureNoFocus>playlist_sub_nofocus.png</textureNoFocus>
         <spaceBetweenItems>8</spaceBetweenItems>
         <textureHeight>93</textureHeight>
         <keepaspectratio>no</keepaspectratio>

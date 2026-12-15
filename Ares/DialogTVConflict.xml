@@ -49,8 +49,8 @@
       <IconYOff>7</IconYOff>
       <itemWidth>96</itemWidth>
       <itemHeight>96</itemHeight>
-      <textureFocus>list_sub_focus.png</textureFocus>
-      <textureNofocus>list_sub_nofocus.png</textureNofocus>
+      <textureFocus>playlist_sub_focus.png</textureFocus>
+      <textureNofocus>playlist_sub_nofocus.png</textureNofocus>
       <spaceBetweenItems>4</spaceBetweenItems>
       <textureHeight>118</textureHeight>
       <keepaspectratio>no</keepaspectratio>

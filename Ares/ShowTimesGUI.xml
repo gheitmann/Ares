@@ -660,7 +660,7 @@
       <posY>548</posY>
       <width>321</width>
       <height>486</height>
-      <texture>DVDCase.png</texture>
+      <texture>dvdmask1.png</texture>
     </control>
     <control>
       <type>fadelabel</type>

@@ -111,8 +111,8 @@
       <posY>682</posY>
       <width>150</width>
       <height>69</height>
-      <textureFocus>osd_play_focus.png</textureFocus>
-      <textureNoFocus>osd_play_nofocus.png</textureNoFocus>
+      <textureFocus>osd_fastforward_focus.png</textureFocus>
+      <textureNoFocus>osd_fastforward_nofocus.png</textureNoFocus>
       <label>Play Track</label>
       <font></font>
       <onleft>15</onleft>

@@ -689,7 +689,7 @@
       <width>80</width>
       <height>80</height>
       <visible>string.equals(#MyVideos.PinLocked, False)</visible>
-      <texture>unlock.png</texture>
+      <texture>lock.png</texture>
       <keepaspectratio>yes</keepaspectratio>
     </control>
 

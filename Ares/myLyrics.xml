@@ -1132,7 +1132,7 @@
       <id>35</id>
       <posX>3169</posX>
       <posY>38</posY>
-      <texture flipY="true" diffuse="Thumb_Mask.png">music_logo.png</texture>      
+      <texture flipY="true" diffuse="Thumb_Mask.png">music_grad.png</texture>      
     </control>
     <control>
       <type>image</type>
@@ -1173,7 +1173,7 @@
       <posY>84</posY>
       <width>10</width>
       <height>10</height>
-      <texture>nowplaying_background.png</texture>      
+      <texture>topbar_background.png</texture>      
     </control>    
   </controls>
 </window>

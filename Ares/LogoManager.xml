@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <window>
   <id>757278</id>
   <defaultcontrol>300</defaultcontrol>
@@ -214,7 +214,7 @@
       <posY>72</posY>
       <width>510</width>
       <height>17</height>
-      <texturebg>osd_progress_background.png</texturebg>
+      <texturebg>osd_progress_back.png</texturebg>
       <lefttexture>osd_progress_left.png</lefttexture>
       <midtexture>osd_progress_mid.png</midtexture>
       <righttexture>osd_progress_right.png</righttexture>

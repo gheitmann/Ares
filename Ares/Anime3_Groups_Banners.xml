@@ -96,8 +96,8 @@
 		<textureWidth>32</textureWidth>
 		<textureHeight>27</textureHeight>
 		<subitems>
-		<subitem>starblack.png</subitem>
-		<subitem>starblue.png</subitem>
+		<subitem>starbad.png</subitem>
+		<subitem>starbest.png</subitem>
 		</subitems>
 		<orientation>horizontal</orientation>
 		<align>left</align>
@@ -127,8 +127,8 @@
 		<textureWidth>32</textureWidth>
 		<textureHeight>27</textureHeight>
 		<subitems>
-		<subitem>starblack.png</subitem>
-		<subitem>starwhite.png</subitem>
+		<subitem>starbad.png</subitem>
+		<subitem>star.png</subitem>
 		</subitems>
 		<orientation>horizontal</orientation>
 		<align>left</align>

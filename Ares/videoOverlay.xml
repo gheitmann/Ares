@@ -56,7 +56,7 @@
       <posY>855</posY>
       <width>78</width>
       <height>77</height>
-      <texture>play_enabled.png</texture>
+      <texture>top_play_enabled.png</texture>
       <visible>!player.paused+!player.forwarding+!player.rewinding</visible>
     </control>
     <control>
@@ -67,7 +67,7 @@
       <posY>855</posY>
       <width>78</width>
       <height>77</height>
-      <texture>pause_enabled.png</texture>
+      <texture>top_play_enabled.png</texture>
       <visible>player.paused</visible>
     </control>
     <control>
@@ -78,7 +78,7 @@
       <posY>855</posY>
       <width>78</width>
       <height>77</height>
-      <texture>fastforward_enabled.png</texture>
+      <texture>top_fastforward_enabled.png</texture>
       <visible>player.forwarding</visible>
     </control>
     <control>
@@ -89,7 +89,7 @@
       <posY>855</posY>
       <width>78</width>
       <height>77</height>
-      <texture>rew_enabled.png</texture>
+      <texture>top_rew_enabled.png</texture>
       <visible>player.rewinding</visible>
     </control>
     <control>

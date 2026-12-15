@@ -206,8 +206,8 @@
       <posY>67</posY>
       <width>72</width>
       <height>63</height>
-      <textureFocus>dialogue_shutdown_focus.png</textureFocus>
-      <textureNoFocus>dialogue_shutdown_nofocus.png</textureNoFocus>
+      <textureFocus>button_focus.png</textureFocus>
+      <textureNoFocus>button_nofocus.png</textureNoFocus>
       <onleft>36</onleft>
       <onright>34</onright>
       <ondown>35</ondown>

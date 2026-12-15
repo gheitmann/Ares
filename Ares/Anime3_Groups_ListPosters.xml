@@ -196,7 +196,7 @@
 		<posY>-50</posY>
 		<width>32</width>
 		<height>27</height>
-		<texture>starblack.png</texture>
+		<texture>starbad.png</texture>
 		<visible>false</visible>
 	  </control>
 
@@ -208,7 +208,7 @@
 		<posY>-50</posY>
 		<width>32</width>
 		<height>27</height>
-		<texture>starblue.png</texture>
+		<texture>starbest.png</texture>
 		<visible>false</visible>
 	  </control>
 	  
@@ -220,7 +220,7 @@
 		<posY>-50</posY>
 		<width>32</width>
 		<height>27</height>
-		<texture>starwhite.png</texture>
+		<texture>star.png</texture>
 		<visible>false</visible>
 	  </control>
 	

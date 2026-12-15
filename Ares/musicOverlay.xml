@@ -172,7 +172,7 @@
       <posY>870</posY>
       <width>78</width>
       <height>77</height>
-      <texture>play_enabled.png</texture>
+      <texture>top_play_enabled.png</texture>
     </control>
     <control>
       <description>Pause logo</description>
@@ -182,7 +182,7 @@
       <posY>870</posY>
       <width>78</width>
       <height>77</height>
-      <texture>pause_enabled.png</texture>
+      <texture>top_play_enabled.png</texture>
     </control>
     <control>
       <description>FF logo</description>
@@ -192,7 +192,7 @@
       <posY>870</posY>
       <width>78</width>
       <height>77</height>
-      <texture>fastforward_enabled.png</texture>
+      <texture>top_fastforward_enabled.png</texture>
     </control>
     <control>
       <description>RW logo</description>
@@ -202,7 +202,7 @@
       <posY>870</posY>
       <width>78</width>
       <height>77</height>
-      <texture>rew_enabled.png</texture>
+      <texture>top_rew_enabled.png</texture>
     </control>
     <control>
       <description>Gap / Normal Icon</description>
@@ -212,7 +212,7 @@
       <posY>957</posY>
       <width>64</width>
       <height>40</height>
-      <texture>logo_gap.png</texture>
+      <texture>-</texture>
       <keepaspectratio>yes</keepaspectratio>
     </control>
     <control>
@@ -224,7 +224,7 @@
       <width>64</width>
       <height>40</height>
       <keepaspectratio>yes</keepaspectratio>
-      <texture>logo_gapless.png</texture>
+      <texture>-</texture>
     </control>
     <control>
       <description>Crossfade Icon</description>
@@ -235,7 +235,7 @@
       <width>64</width>
       <height>40</height>
       <keepaspectratio>yes</keepaspectratio>
-      <texture>logo_crossfade.png</texture>
+      <texture>-</texture>
     </control>
     <control>
       <description>album/artist/genre etc info label</description>

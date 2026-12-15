@@ -22,7 +22,7 @@
       <posY>150</posY>
       <width>1800</width>
       <height>900</height>
-      <texture>list_back.png</texture>
+      <texture>osd_backd.png</texture>
       <visible>!control.isvisible(2700)</visible>
     </control>
     <control>

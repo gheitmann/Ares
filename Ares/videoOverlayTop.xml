@@ -22,7 +22,7 @@
       <posY>855</posY>
       <width>78</width>
       <height>77</height>
-      <texture>fastforward_enabled.png</texture>
+      <texture>top_fastforward_enabled.png</texture>
       <visible>player.forwarding</visible>
     </control>
     <control>
@@ -71,7 +71,7 @@
       <posY>855</posY>
       <width>78</width>
       <height>77</height>
-      <texture>rew_enabled.png</texture>
+      <texture>top_rew_enabled.png</texture>
       <visible>player.rewinding</visible>
     </control>
   </controls>

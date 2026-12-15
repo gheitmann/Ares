@@ -90,7 +90,7 @@
       <posY>520</posY>
       <width>700</width>
       <height>350</height>
-      <texture>preview.jpg</texture>
+      <texture>preview.png</texture>
     </control>
   </controls>
 </window>

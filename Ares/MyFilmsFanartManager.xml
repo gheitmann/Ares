@@ -34,7 +34,7 @@
       <posY>0</posY>
       <width>1920</width>
       <height>1080</height>
-      <texture>mainoverlay.png</texture>
+      <texture>darkoverlay.png</texture>
       <visible>!facadeview.filmstrip</visible>
     </control>
     <control>
@@ -45,7 +45,7 @@
       <posY>0</posY>
       <width>1920</width>
       <height>1080</height>
-      <texture>filmstrip_overlay.png</texture>
+      <texture>MyAnime3\anime3_filmstrip_overlay.png</texture>
       <visible>facadeview.filmstrip</visible>
     </control>
     <!-- :::::::::::::: TOP BAR :::::::::::::: -->
@@ -353,7 +353,7 @@
       <buttonwidth>159</buttonwidth>
       <buttonheight>1080</buttonheight>
       <textureFocus>-</textureFocus>
-      <textureNoFocus>Action_nofocus.png</textureNoFocus>
+      <textureNoFocus>button_nofocus.png</textureNoFocus>
       <width>852</width>
       <height>1350</height>
       <dimColor>00ffffff</dimColor>
@@ -371,7 +371,7 @@
         <posY>73</posY>
         <width>550</width>
         <height>886</height>
-        <texture>Backslide.png</texture>
+        <texture>context_background.png</texture>
         <colorDiffuse>fffffffff</colorDiffuse>
         <visible>!Control.HasFocus(50)</visible>
         <animation effect="slide" time="70" start="-300,0" reversible="false">visible</animation>
@@ -419,6 +419,5 @@
         </control>
       </control>
     </control>
-    <import>TVSeries.Overlay.xml</import>
   </controls>
 </window>

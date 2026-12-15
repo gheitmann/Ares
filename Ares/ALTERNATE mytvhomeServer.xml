@@ -9,7 +9,7 @@
       <description>BG</description>
       <type>image</type>
       <id>1</id>
-      <texture>background_02.jpg</texture>
+      <texture>context_background.png</texture>
       <width>1920</width>
       <height>1080</height>
     </control>
@@ -39,10 +39,10 @@
         <id>8</id>
         <label>707</label>
         <textalign>right</textalign>
-        <textureFocus>togglebutton-on-focusTV.png</textureFocus>
-        <textureNoFocus>togglebutton-on-nofocusTV.png</textureNoFocus>
-        <AltTextureFocus>togglebutton-off-focusTV.png</AltTextureFocus>
-        <AltTextureNoFocus>togglebutton-off-nofocusTV.png</AltTextureNoFocus>
+        <textureFocus>button_focus.png</textureFocus>
+        <textureNoFocus>button_nofocus.png</textureNoFocus>
+        <AltTextureFocus>button_focus.png</AltTextureFocus>
+        <AltTextureNoFocus>button_nofocus.png</AltTextureNoFocus>
         <onup>17</onup>
         <ondown>7</ondown>
         <onright>99</onright>
@@ -186,7 +186,7 @@
       <posY>120</posY>
       <width>720</width>
       <height>418</height>
-      <texture>LCD.png</texture>
+      <texture>-</texture>
     </control>
     <control>
       <description>video window</description>
@@ -209,7 +209,7 @@
       <posY>570</posY>
       <width>381</width>
       <height>28</height>
-      <texture>osd_progress_background_medium.png</texture>
+      <texture>osd_progress_back.png</texture>
       <visible>yes</visible>
     </control>
     <control>

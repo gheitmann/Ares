@@ -17,7 +17,7 @@
                   <posY>580</posY>
                   <width>1220</width>
                   <height>150</height>
-                  <texture>list_sub_focus.png</texture>
+                  <texture>playlist_sub_focus.png</texture>
                   <colordiffuse>ccffffff</colordiffuse>
                   <visible>plugin.isenabled(Latest Media Handler)+plugin.isenabled(MyFilms)+string.equals(#latestMediaHandler.myfilms.latest.enabled,True)+!Player.hasmedia</visible>
                 </control> -->

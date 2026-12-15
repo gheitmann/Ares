@@ -99,8 +99,8 @@
       <textYOff>0</textYOff>
       <width>75</width>
       <height>75</height>
-      <textureFocus>dialogue_ok_focus.png</textureFocus>
-      <textureNoFocus>dialogue_ok_nofocus.png</textureNoFocus>
+      <textureFocus>button_focus.png</textureFocus>
+      <textureNoFocus>button_nofocus.png</textureNoFocus>
       <label>-</label>
       <textalign>center</textalign>
       <onleft>3</onleft>
@@ -117,8 +117,8 @@
       <textYOff>0</textYOff>
       <width>75</width>
       <height>75</height>
-      <textureFocus>dialogue_exit_focus.png</textureFocus>
-      <textureNoFocus>dialogue_exit_nofocus.png</textureNoFocus>
+      <textureFocus>button_focus.png</textureFocus>
+      <textureNoFocus>button_nofocus.png</textureNoFocus>
       <label>-</label>
       <textalign>center</textalign>
       <onleft>10</onleft>

@@ -23,7 +23,7 @@ including the text (the alpha component of textcolor is ignored)
     <posY>37</posY>
     <width>1066</width>
     <height>237</height>
-    <texture>VisualizationTrackInfo.png</texture>
+    <texture>-</texture>
     <alpha>0xff</alpha>
   </control>
   <control>
@@ -94,7 +94,7 @@ including the text (the alpha component of textcolor is ignored)
     <posY>871</posY>
     <width>114</width>
     <height>136</height>
-    <texture>pause_enabled.png</texture>
+    <texture>top_play_enabled.png</texture>
   </control>
   <control>
     <description>Play Icon</description>
@@ -104,7 +104,7 @@ including the text (the alpha component of textcolor is ignored)
     <posY>871</posY>
     <width>135</width>
     <height>129</height>
-    <texture>play_enabled.png</texture>
+    <texture>top_play_enabled.png</texture>
   </control>
   <control>
     <description>FF Icon</description>
@@ -114,7 +114,7 @@ including the text (the alpha component of textcolor is ignored)
     <posY>871</posY>
     <width>196</width>
     <height>129</height>
-    <texture>fastforward_enabled.png</texture>
+    <texture>top_fastforward_enabled.png</texture>
   </control>
   <control>
     <description>Rew Icon</description>
@@ -124,7 +124,7 @@ including the text (the alpha component of textcolor is ignored)
     <posY>871</posY>
     <width>196</width>
     <height>129</height>
-    <texture>rew_enabled.png</texture>
+    <texture>top_rew_enabled.png</texture>
   </control>
   <control>
     <description>Stop Icon</description>
@@ -134,7 +134,7 @@ including the text (the alpha component of textcolor is ignored)
     <posY>871</posY>
     <width>172</width>
     <height>121</height>
-    <texture>logo_stop.png</texture>
+    <texture>-</texture>
   </control>
   <control>
     <description>Crossfade Icon</description>
@@ -144,7 +144,7 @@ including the text (the alpha component of textcolor is ignored)
     <posY>871</posY>
     <width>144</width>
     <height>100</height>
-    <texture>logo_crossfade.png</texture>
+    <texture>-</texture>
   </control>
   <control>
     <description>Gap Icon</description>
@@ -154,7 +154,7 @@ including the text (the alpha component of textcolor is ignored)
     <posY>871</posY>
     <width>144</width>
     <height>100</height>
-    <texture>logo_gap.png</texture>
+    <texture>-</texture>
   </control>
   <control>
     <description>Gapless Icon</description>
@@ -164,6 +164,6 @@ including the text (the alpha component of textcolor is ignored)
     <posY>871</posY>
     <width>144</width>
     <height>100</height>
-    <texture>logo_gapless.png</texture>
+    <texture>-</texture>
   </control>
 </controls>

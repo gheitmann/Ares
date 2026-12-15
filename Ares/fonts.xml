@@ -102,4 +102,124 @@
 </font>
 
 
+
+<font>
+	<name>font8</name>
+	<filename>AvalonType Light</filename>
+	<height>8</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>font101</name>
+	<filename>AvalonType Light</filename>
+	<height>10</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>font111</name>
+	<filename>AvalonType Light</filename>
+	<height>11</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>font121</name>
+	<filename>AvalonType Light</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>font181</name>
+	<filename>Hind Vadodara SemiBold</filename>
+	<height>18</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>font181bold</name>
+	<filename>Hind Vadodara SemiBold</filename>
+	<height>18</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>font16bold</name>
+	<filename>Hind Vadodara SemiBold</filename>
+	<height>16</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>font32</name>
+	<filename>Hind Vadodara SemiBold</filename>
+	<height>32</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>font24</name>
+	<filename>Hind Vadodara SemiBold</filename>
+	<height>24</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>fontB11</name>
+	<filename>Hind Vadodara SemiBold</filename>
+	<height>11</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>TitanLight12</name>
+	<filename>AvalonType Light</filename>
+	<height>12</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>TitanLight16</name>
+	<filename>AvalonType Light</filename>
+	<height>16</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>mediastream13</name>
+	<filename>AvalonType Light</filename>
+	<height>13</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>Label</name>
+	<filename>AvalonType Light</filename>
+	<height>13</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
+
+<font>
+	<name>Menutitle</name>
+	<filename>Hind Vadodara SemiBold</filename>
+	<height>18</height>
+	<start>0</start>
+	<end>1536</end>
+</font>
 </fonts>

@@ -380,8 +380,8 @@
       <posY>907</posY>
       <width>58</width>
       <height>43</height>
-      <textureFocus>scroll-up-focus.png</textureFocus>
-      <textureNoFocus>scroll-up.png</textureNoFocus>
+      <textureFocus>page_up_focus.png</textureFocus>
+      <textureNoFocus>page_up_nofocus.png</textureNoFocus>
       <label>-</label>
       <onleft>1237</onleft>
       <onright>32</onright>
@@ -397,8 +397,8 @@
       <posY>903</posY>
       <width>58</width>
       <height>43</height>
-      <textureFocus>scroll-down-focus.png</textureFocus>
-      <textureNoFocus>scroll-down.png</textureNoFocus>
+      <textureFocus>page_down_focus.png</textureFocus>
+      <textureNoFocus>page_down_nofocus.png</textureNoFocus>
       <label>-</label>
       <onleft>31</onleft>
       <onright>1237</onright>
@@ -414,8 +414,8 @@
       <posY>883</posY>
       <width>36</width>
       <height>36</height>
-      <textureFocus>scroll-up-focus-black.png</textureFocus>
-      <textureNoFocus>scroll-up-black.png</textureNoFocus>
+      <textureFocus>page_up_focus.png</textureFocus>
+      <textureNoFocus>page_up_nofocus.png</textureNoFocus>
       <label>-</label>
       <onleft>31</onleft>
       <onright>34</onright>
@@ -431,8 +431,8 @@
       <posY>865</posY>
       <width>36</width>
       <height>36</height>
-      <textureFocus>scroll-down-focus-black.png</textureFocus>
-      <textureNoFocus>scroll-down-black.png</textureNoFocus>
+      <textureFocus>page_down_focus.png</textureFocus>
+      <textureNoFocus>page_down_nofocus.png</textureNoFocus>
       <label>-</label>
       <onleft>33</onleft>
       <onright>31</onright>

@@ -19,7 +19,7 @@
       <id>2</id>
       <posX>159</posX>
       <posY>37</posY>
-      <texture>coverart_logo.png</texture>
+      <texture>coverartm.png</texture>
     </control>
     <control>
       <type>image</type>
@@ -29,7 +29,7 @@
       <posY>930</posY>
       <width>250</width>
       <height>84</height>
-      <texture>amazonlogo.png</texture>
+      <texture>-</texture>
       <centered>yes</centered>
       <keepaspectratio>yes</keepaspectratio>
     </control>
@@ -39,7 +39,7 @@
       <posX>732</posX>
       <posY>723</posY>
       <width>919</width>
-      <texture>osd_progress_BH Music.jpg</texture>
+      <texture>osd_progress_back.png</texture>
     </control>
     <control>
       <type>image</type>
@@ -47,7 +47,7 @@
       <posX>732</posX>
       <posY>849</posY>
       <width>919</width>
-      <texture>osd_progress_BH Music.jpg</texture>
+      <texture>osd_progress_back.png</texture>
     </control>
     <control>
       <type>fadelabel</type>

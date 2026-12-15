@@ -23,7 +23,7 @@
       <id>1</id>
       <posX>630</posX>
       <posY>475</posY>
-      <texture>list_sub_focus.png</texture>
+      <texture>playlist_sub_focus.png</texture>
       
       
     </control>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>4758</id>
   <defaultcontrol>13</defaultcontrol>
@@ -385,7 +385,7 @@
       <posX>18</posX>
       <posY>10</posY>
       <width>236</width>
-      <texture>volumelevel.png</texture>
+      <texture>volume.states.png</texture>
       <colordiffuse>80ffffff</colordiffuse>
       <visible>control.isVisible(501)+!control.isVisible(500)</visible>
     </control>

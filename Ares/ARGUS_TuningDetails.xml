@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <!--version="1.0" encoding="utf-8" standalone="yes"-->
 <window>
   <id>3012</id>
@@ -191,7 +191,7 @@
       <posY>657</posY>
       <width>606</width>
       <height>39</height>
-      <texture>osd_progress_background.png</texture>
+      <texture>osd_progress_back.png</texture>
     </control>
     <control>
       <description>Signal quality progress bar</description>
@@ -227,7 +227,7 @@
       <posY>657</posY>
       <width>606</width>
       <height>39</height>
-      <texture>osd_progress_background.png</texture>
+      <texture>osd_progress_back.png</texture>
     </control>
     <control>
       <description>Signal quality progress bar</description>
@@ -254,7 +254,7 @@
       <posY>735</posY>
       <width>510</width>
       <height>300</height>
-      <texture>LCD.png</texture>
+      <texture>-</texture>
     </control>
     <control>
       <description>TV preview window</description>

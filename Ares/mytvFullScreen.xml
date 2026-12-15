@@ -23,7 +23,7 @@
       <posX>2934</posX>
       <posY>456</posY>
       <visible>control.isvisible(10)|control.isvisible(11)|control.isvisible(12)</visible>
-      <texture>video-overlay.png</texture>
+      <texture>video_overglow.png</texture>
       <colorkey>0</colorkey>
       <colordiffuse>white</colordiffuse>
     </control>

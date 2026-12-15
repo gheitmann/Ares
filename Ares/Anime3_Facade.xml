@@ -191,9 +191,9 @@
 		  <label1YOff>1430</label1YOff>
 		  <label2YOff>1390</label2YOff>
 		  <pageSize>5</pageSize>
-          <scrollbarBackground>scrollbar_bg.png</scrollbarBackground>
-          <scrollbarLeft>scrollbar_left_hor.png</scrollbarLeft>
-          <scrollbarRight>scrollbar_right_hor.png</scrollbarRight>
+          <scrollbarBackground>bar_hor.png</scrollbarBackground>
+          <scrollbarLeft>bar_hor.png</scrollbarLeft>
+          <scrollbarRight>bar_hor.png</scrollbarRight>
           <scrollbarWidth>689</scrollbarWidth>
 		  <scrollbarHeight>4</scrollbarHeight>
           <scrollbarYOff>538</scrollbarYOff>

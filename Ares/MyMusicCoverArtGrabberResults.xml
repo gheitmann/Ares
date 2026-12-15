@@ -149,7 +149,7 @@
       <posY>930</posY>
       <width>250</width>
       <height>84</height>
-      <texture>amazonlogo.png</texture>
+      <texture>-</texture>
       <centered>yes</centered>
       <keepaspectratio>yes</keepaspectratio>
     </control>

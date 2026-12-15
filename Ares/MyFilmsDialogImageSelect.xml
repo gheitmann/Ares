@@ -38,7 +38,7 @@
       <posY>0</posY>
       <width>1156</width>
       <height>1080</height>
-      <texture>bg_right.png</texture>
+      <texture>osd_right.png</texture>
       <colorDiffuse>ffffffff</colorDiffuse>
     </control>
     <!-- 		<control>
@@ -72,8 +72,8 @@
       <posY>64</posY>
       <width>45</width>
       <height>45</height>
-      <textureFocus>button_close_focus.png</textureFocus>
-      <textureNoFocus>button_close_nofocus.png</textureNoFocus>
+      <textureFocus>button_focus.png</textureFocus>
+      <textureNoFocus>button_nofocus.png</textureNoFocus>
       <label>-</label>
       <onleft>3</onleft>
       <onright>3</onright>
@@ -89,7 +89,7 @@
       <posY>70</posY>
       <width>1110</width>
       <height>79</height>
-      <texture>bg_facade_line_nofocus.png</texture>
+      <texture>context_background.png</texture>
       <colordiffuse>77ffffff</colordiffuse>
       <animation effect="fade" time="500" reversible="false">WindowOpen</animation>
     </control>
@@ -119,8 +119,8 @@
         <itemWidth>99</itemWidth>
         <itemHeight>141</itemHeight>
         <keepaspectratio>yes</keepaspectratio>
-        <textureFocus>bg_facade_line_focus.png</textureFocus>
-        <textureNoFocus>bg_facade_line_nofocus.png</textureNoFocus>
+        <textureFocus>general_overlay_selecteditem.png</textureFocus>
+        <textureNoFocus>context_background.png</textureNoFocus>
         <textureHeight>165</textureHeight>
         <font>font18</font>
         <spaceBetweenItems>0</spaceBetweenItems>

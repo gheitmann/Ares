@@ -49,7 +49,7 @@
         <label>test</label>
         <font></font>
 		<onclick>#(skin.setfocus(3003,8997))</onclick>
-        <textureFocus>if.png</textureFocus>
+        <textureFocus>-</textureFocus>
         <textureNoFocus>i.png</textureNoFocus>
         <onleft>221</onleft>
         <onright>997</onright>
