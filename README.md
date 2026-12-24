@@ -13,9 +13,9 @@ author Wizard123).
 
 | Item | Value |
 |---|---|
-| Version | **1.4.0.999** (upstream skin 1.4.0.0, theme default) |
-| Package | `dist/Ares-1.4.0.999-MP139.mpe1` - 2186 payload files, 92.9 MB |
-| Skin | `%Skin%\Ares` (439 XML, 1720 images, themes, sounds) |
+| Version | **1.4.1.0** (upstream skin 1.4.0.0, theme default) |
+| Package | `dist/Ares-1.4.1.0-MP139.mpe1` - 2606 payload files, 104.4 MB |
+| Skin | `%Skin%\Ares` (571 XML, 1996 images, themes, sounds) |
 | Plugin | `%Plugins%\process\AresPlugin.dll` - AnyCPU, rebuilt |
 | Fonts | `%Fonts%\AvalonTypeLight.ttf`, `HELN.TTF`, `HindVadodara-SemiBold.ttf`, `MediaPortalDefault.ttf` |
 | Tool | `%Base%\AresBackupRestore.exe` |
@@ -35,6 +35,14 @@ author Wizard123).
 - Package from `Ares.xmp2` via `tools/xmp2_to_template.py`, `MpeIndex`,
   `tools/package.py`: version 1.4.0.999, MediaPortal dependency 1.4.0.0 - 1.999
   (warning only), LocalFileName paths relative to the packaging folder.
+- 1.4.1.0: the skin now owns the plugin layouts and media. 421 files that
+  plugin MPE1 packages installed under `%Skin%\Ares` were added to `Ares/`
+  (VeraControl, MyPipes, Frustration, ClickfinderProgramGuide, MySports,
+  MyFilms, MyHexxagon, MyVideoImporter, MP-TVSeries, MovingPictures, Trakt and
+  more); `movingpictures.xml` and `TVSeries.xml` carry the plugins' invisible
+  compatibility stub controls. Rebuild with `tools/update_package.py
+  --version 1.4.1.0` (appends new skin files to `packaging/template.xml`,
+  drops the duplicate SkinSettings entry, runs MpeIndex and `tools/package.py`).
 
 ## Verification
 
@@ -44,6 +52,16 @@ author Wizard123).
 | Client x64 | `Main: Skin is Ares using theme default`, Basic Home renders (tiles TV Guide, MovingPictures, TVShows, Music, Recorded TV, power button, page dots), 0 `SKIN: Missing`; AresPlugin starts, writes `AresPlugin.log` and fills `#PluginTileList` in `PluginDefines.xml` |
 | Client x86 | same skin load, 0 `SKIN: Missing`, AresPlugin starts |
 | Before the plugin fix (x64) | `Unable to start plugin: AresPlugin.ImagePlugin exception: DirectoryNotFoundException ... C:\ProgramData\Team MediaPortal\MediaPortal\skin\Ares\media\btn\unfocus` |
+| 1.4.1.0 standalone sweep x64/x86 | skin package alone in both portable 1.39 clients: 56/56 plugin windows open, 0 skin errors |
+
+1.4.1.0 open items: four plugins log missing control ids from the older Ares
+layouts (FritzBox `FritzManager.xml:4711`; MPEIPlugin `myextensions2.xml:10,11`;
+MyFilms `MyFilms.xml:22,2001-2003,2012`; ShowTimes `ShowTimesGUI.xml:51-53,55,56`);
+their packages keep their own layouts until the Ares layouts define the
+controls. `TVSeries.ArtworkChooser.xml` and `TVSeries.Playlist.xml` import
+`common.overlay.xml`, which Ares does not carry (no runtime skin error).
+90 pre-existing Ares layouts that differ from the plugin copies stay unchanged
+(77 different, 7 binary, 10 controls-superset).
 
 Note: the bundled movie-news RSS URI (`movieweb.com/rss/movie-news`) is dead -
 AresPlugin logs `Error pulling latest movie news from Movieweb.com.` (own log
