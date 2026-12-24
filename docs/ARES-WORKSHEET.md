@@ -43,7 +43,8 @@ MpeIndex `installable=2186`, `package.py` → 2186 Dateien, 92.930.262 B, SHA-25
 
 - 421 plugin payload files that plugin MPE1 packages installed under
   `%Skin%\Ares` were added to `Ares\` (536 payload entries for Ares across the
-  plugin packages; 19 already present, 96 divergent existing files kept).
+  plugin packages; 19 already present, 94 divergent existing files kept and 2
+  stub layouts adopted).
 - `classify_divergent.py`: 77 `different`, 7 binary, 10 controls-superset (kept),
   2 `stubs-only` (`movingpictures.xml`, `TVSeries.xml`, now with the plugins'
   invisible compatibility stub controls).

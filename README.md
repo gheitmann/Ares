@@ -60,7 +60,7 @@ MyFilms `MyFilms.xml:22,2001-2003,2012`; ShowTimes `ShowTimesGUI.xml:51-53,55,56
 their packages keep their own layouts until the Ares layouts define the
 controls. `TVSeries.ArtworkChooser.xml` and `TVSeries.Playlist.xml` import
 `common.overlay.xml`, which Ares does not carry (no runtime skin error).
-90 pre-existing Ares layouts that differ from the plugin copies stay unchanged
+94 pre-existing Ares layouts that differ from the plugin copies stay unchanged
 (77 different, 7 binary, 10 controls-superset).
 
 Note: the bundled movie-news RSS URI (`movieweb.com/rss/movie-news`) is dead -
