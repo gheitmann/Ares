@@ -13,8 +13,8 @@ author Wizard123).
 
 | Item | Value |
 |---|---|
-| Version | **1.4.2.0** (upstream skin 1.4.0.0, theme default) |
-| Package | `dist/Ares-1.4.2.0-MP139.mpe1` - 2606 payload files, 104.4 MB |
+| Version | **1.4.3.0** (upstream skin 1.4.0.0, theme default) |
+| Package | `dist/Ares-1.4.3.0-MP139.mpe1` - 2606 payload files, 104.4 MB |
 | Skin | `%Skin%\Ares` (571 XML, 1996 images, themes, sounds) |
 | Plugin | `%Plugins%\process\AresPlugin.dll` - AnyCPU, rebuilt |
 | Fonts | `%Fonts%\AvalonTypeLight.ttf`, `HELN.TTF`, `HindVadodara-SemiBold.ttf`, `MediaPortalDefault.ttf` |
@@ -43,6 +43,7 @@ author Wizard123).
   compatibility stub controls. Rebuild with `tools/update_package.py
   --version 1.4.1.0` (appends new skin files to `packaging/template.xml`,
   drops the duplicate SkinSettings entry, runs MpeIndex and `tools/package.py`).
+- 1.4.3.0: MPEIPlugin compatibility stub controls added to the Extensions layouts where the skin's older layout lacked the bound control ids (myextensions2.xml 9/10/11, myextensions2settings.xml 3, myextensions2info.xml 9); P4 sweep after standalone install into both portable clients: MPEIPlugin window 801 opens on all 21 complete skins x64 and x86 with 0 missing controls, 0 skin errors.
 - 1.4.2.0: `Ares/FritzManager.xml` carries the FritzBox Feed label control
   (id 4711, property `headerLabel`) from the FritzBox plugin's Ares layout;
   FritzBox no longer logs a missing control id for Ares. Rebuild with

@@ -266,5 +266,27 @@
         <texture>status_editorpick.png</texture>
       </control>      
     </control> 
+    <control>
+      <description>compatibility stub: btnOnlyStable</description>
+      <type>checkbutton</type>
+      <id>10</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
+    <control>
+      <description>compatibility stub: btnOnlyCompatible</description>
+      <type>checkbutton</type>
+      <id>11</id>
+      <posX>-10</posX>
+      <posY>-10</posY>
+      <width>1</width>
+      <height>1</height>
+      <visible>no</visible>
+      <label></label>
+    </control>
   </controls>
 </window>
