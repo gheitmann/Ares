@@ -161,5 +161,20 @@
       <align>left</align>
     </control>
 
+    <control>
+    <description>Feed label</description>
+    <type>fadelabel</type>
+    <id>4711</id>
+    <posX>1030</posX>
+    <posY>200</posY>
+    <width>500</width>
+    <height>96</height>
+    <font>TitanLight14</font>
+    <label></label>
+    <visible>yes</visible>
+    <align>center</align>
+    <animation effect="fade" time="250">Visible</animation>
+    <animation effect="fade" time="0">Hidden</animation>
+    </control>
   </controls>
 </window>
