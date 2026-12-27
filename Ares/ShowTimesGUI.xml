@@ -89,6 +89,7 @@
       <textcolor>ffd8963c</textcolor>
       <align>right</align>
       <label>#st_api_usage</label>
+      <visible>string.equals(#st_api_usage)+!string.equals(#st_api_usage,n/a)</visible>
     </control>
     <control>
       <description>schedule list</description>

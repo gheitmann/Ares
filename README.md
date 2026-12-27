@@ -117,3 +117,9 @@ Package 1.4.9.0 rebuilt with the replaced layout members; bytes otherwise identi
 The categories layout printed the literal `#CategorieGroup` when the plugin had not set the property yet (Highlights and preview states). `ClickfinderProgramGuideCategories.xml` now shows the `#CategorieGroup` label only when the property has a value (`string.equals(#CategorieGroup)`).
 
 Package 1.4.10.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package. Portable x64 verification: ClickfinderProgramGuide Highlights window opens on Ares with seeded highlights (HERMES_CPG_TIPP, HERMES_CPG_HIGHLIGHT), no unresolved property tokens, 0 missing textures, 0 missing controls, 0 skin errors.
+
+## ShowTimes: unavailable API usage label (1.4.11.0)
+
+ShowTimes writes the provider usage summary (`#st_api_usage`) when it can reach the usage endpoint; with an offline or rejected key the value is `n/a`. `ShowTimesGUI.xml` now shows the usage label only while the property is set and not `n/a`.
+
+Package 1.4.11.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package. Portable x64 verification: ShowTimes window 7111992 opens on Ares with a cached fixture schedule (today and tomorrow, two movies), no `n/a` label, 0 missing textures, 0 missing controls, 0 skin errors.
