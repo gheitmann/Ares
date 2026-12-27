@@ -191,7 +191,8 @@
       <id>1</id>
       <posX>1875</posX>
       <posY>126</posY>
-      <label>#CategorieGroup</label>
+      <label>#CategorieGroup</label>
+      <visible>string.equals(#CategorieGroup)</visible>
       <font>mediastream10</font>
       <align>right</align>
       <textcolor>FFdddddd</textcolor>
