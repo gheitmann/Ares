@@ -129,3 +129,11 @@ Package 1.4.11.0 rebuilt with the replaced layout member; bytes otherwise identi
 With the MyTorrents web page disabled the plugin sets `#MyTorrents.WebAddress` to `(turn it on: Configuration > Background)`. `MP-MyTorrents.xml` now hides the four web hint labels while the property contains `turn it on`, so the window no longer invites the user to open a page that is not running.
 
 Package 1.4.12.0 rebuilt with the replaced layout member; bytes otherwise identical to the previous package. Portable x64 verification: MyTorrents window opens on Ares connected to the local Transmission fixture (1 torrent, download folder shown), 0 missing textures, 0 missing controls, 0 skin errors.
+
+## MediaPortal 1.39 REVIEW baseline fixes (1.4.12.1)
+
+MediaPortal 1.39 skin layout fix.
+
+* Add `SkinInfo.xml` (window 7982, MediaPortal.Plugins.mySkinInfo.GUISkinInfo) with the contract controls 0, 1, 2 and 3 (skin info page with Back control). The skin previously had no layout for window 7982, so the plugin window fell back to the missing-skin-file screen.
+* Package 1.4.12.1 rebuilt with the added payload member; all other bytes unchanged.
+* Retested in both portable MediaPortal 1.39 clients (x64/x86); the SkinInfo window opens with the skin info page and Escape returns to Basic Home.
