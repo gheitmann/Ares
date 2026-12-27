@@ -113,7 +113,9 @@
         <label>#HTPCInfo.TranslationSensorTemperature:</label>
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
-      </control>
+      
+      <visible>!string.equals(#HTPCInfo.SensorTemperatureGPU,n/a)</visible>
+    </control>
       <control>
         <description>Temperature Sensors Value</description>
         <type>fadelabel</type>
@@ -124,7 +126,9 @@
         <label>GPU: #HTPCInfo.SensorTemperatureGPU / PC: #HTPCInfo.SensorTemperatureSystem / CPU1: #HTPCInfo.SensorTemperatureCPU1 / CPU2: #HTPCInfo.SensorTemperatureCPU2 / CPU3: #HTPCInfo.SensorTemperatureCPU3 / CPU4: #HTPCInfo.SensorTemperatureCPU4 / HDD: #HTPCInfo.SensorTemperatureHD0</label>
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
-      </control>
+      
+      <visible>!string.equals(#HTPCInfo.SensorTemperatureGPU,n/a)</visible>
+    </control>
       <control>
         <description>Fan Sensors</description>
         <type>label</type>
@@ -134,7 +138,9 @@
         <label>#HTPCInfo.TranslationSensorFan:</label>
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
-      </control>
+      
+      <visible>!string.equals(#HTPCInfo.SensorFanCPU,n/a)</visible>
+    </control>
       <control>
         <description>Fan Sensors Value</description>
         <type>label</type>
@@ -144,7 +150,9 @@
         <label>Case-Fan: #HTPCInfo.SensorFanCase / CPU-Fan: #HTPCInfo.SensorFanCPU / GPU-Fan: #HTPCInfo.SensorFanGPUFan</label>
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
-      </control>
+      
+      <visible>!string.equals(#HTPCInfo.SensorFanCPU,n/a)</visible>
+    </control>
       <control>
         <description>Voltage Sensors</description>
         <type>label</type>
@@ -154,7 +162,9 @@
         <label>#HTPCInfo.TranslationSensorVoltage:</label>
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
-      </control>
+      
+      <visible>!string.equals(#HTPCInfo.SensorVoltageVCC3V,n/a)</visible>
+    </control>
       <control>
         <description>Voltage Sensors Value</description>
         <type>label</type>
@@ -164,7 +174,9 @@
         <label>VCC3V: #HTPCInfo.SensorVoltageVCC3V / VSB3V: #HTPCInfo.SensorVoltageVSB3V / Battery: #HTPCInfo.SensorVoltageBattery</label>
         <font>font10</font>
         <textcolor>eaeaea</textcolor>
-      </control>
+      
+      <visible>!string.equals(#HTPCInfo.SensorVoltageVCC3V,n/a)</visible>
+    </control>
     </control>
     <!-- ************************************ MENU STYLE INFO WINDOW ******************************* -->
     <!-- *** HTPC Machine Info labels *** -->

@@ -93,7 +93,7 @@
       <align>center</align>
       <font>font10</font>
       <textcolor>eaeaea</textcolor>
-      <visible>!player.hasmedia</visible>	  
+      <visible>!player.hasmedia+!string.equals(#HTPCInfo.SensorTemperatureGPU,n/a)+!string.equals(#HTPCInfo.SensorTemperatureCPUPackage,n/a)+!string.equals(#HTPCInfo.SensorTemperatureSystem,n/a)+!string.equals(#HTPCInfo.SensorTemperatureHD0,n/a)</visible>	  
     </control>
     <!-- *** Button *** -->
     <control>

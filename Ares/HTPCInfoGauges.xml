@@ -273,7 +273,7 @@
       <posX>379</posX>
       <posY>257</posY>
       <label>Temperature</label>
-      <visible>Control.IsVisible(53)</visible>
+      <visible>Control.IsVisible(53)+!string.equals(#HTPCInfo.SensorTemperatureCPUPackage,n/a)</visible>
       <font>font10</font>
       <textcolor>eaeaea</textcolor>
     </control>
@@ -284,7 +284,7 @@
       <posX>585</posX>
       <posY>257</posY>
       <label>#HTPCInfo.SensorTemperatureCPUPackage</label>
-      <visible>Control.IsVisible(53)</visible>
+      <visible>Control.IsVisible(53)+!string.equals(#HTPCInfo.SensorTemperatureCPUPackage,n/a)</visible>
       <font>font10</font>
       <textcolor>eaeaea</textcolor>
     </control>
@@ -295,7 +295,7 @@
       <posX>379</posX>
       <posY>280</posY>
       <label>Voltage</label>
-      <visible>Control.IsVisible(53)</visible>
+      <visible>Control.IsVisible(53)+!string.equals(#HTPCInfo.SensorVoltageVCC3V,n/a)</visible>
       <font>font10</font>
       <textcolor>eaeaea</textcolor>
     </control>
@@ -306,7 +306,7 @@
       <posX>585</posX>
       <posY>280</posY>
       <label>#HTPCInfo.SensorVoltageVCC3V</label>
-      <visible>Control.IsVisible(53)</visible>
+      <visible>Control.IsVisible(53)+!string.equals(#HTPCInfo.SensorVoltageVCC3V,n/a)</visible>
       <font>font10</font>
       <textcolor>eaeaea</textcolor>
     </control>
@@ -317,7 +317,7 @@
       <posX>379</posX>
       <posY>304</posY>
       <label>Fanspeed</label>
-      <visible>Control.IsVisible(53)</visible>
+      <visible>Control.IsVisible(53)+!string.equals(#HTPCInfo.SensorFanCPU,n/a)</visible>
       <font>font10</font>
       <textcolor>eaeaea</textcolor>
     </control>
@@ -328,7 +328,7 @@
       <posX>585</posX>
       <posY>304</posY>
       <label>#HTPCInfo.SensorFanCPU</label>
-      <visible>Control.IsVisible(53)</visible>
+      <visible>Control.IsVisible(53)+!string.equals(#HTPCInfo.SensorFanCPU,n/a)</visible>
       <font>font10</font>
       <textcolor>eaeaea</textcolor>
     </control>
