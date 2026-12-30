@@ -22,7 +22,7 @@
     <control>
       <description>BG</description>
       <type>image</type>
-      <id>0</id>
+      <id>50</id>
       <texture>#backgroundcolour</texture>
       <width>1920</width>
       <height>1080</height>

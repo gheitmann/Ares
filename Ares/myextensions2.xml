@@ -18,7 +18,7 @@
 	  <control>
         <description>Cover Art</description>
         <type>image</type>
-        <id>0</id>
+        <id>50</id>
         <posX>40</posX>
         <posY>190</posY>
         <width>1845</width>

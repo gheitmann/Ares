@@ -96,7 +96,7 @@ multiple view modes.
 		<control>
 		  <description>Default Background</description>
 		  <type>image</type>
-		  <id>0</id>
+		  <id>50</id>
 		  <posX>0</posX>
 		  <posY>0</posY>
 		  <width>1920</width>
