@@ -16,7 +16,7 @@
       <id>0</id>
       <posX>169</posX>
       <posY>39</posY>
-      <texture>defaultlogo.png</texture>
+      
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
     </control>

@@ -10,7 +10,7 @@
 		<posY>0</posY>
 		<width>1920</width>
 		<height>1080</height>
-		<texture>fanart_overlay.png</texture>
+		texturefanart_overlay.pngfanart_overlay.png
     <visible>!Control.IsVisible(51)</visible>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
@@ -24,7 +24,7 @@
 		<posY>252</posY>
 		<width>1903</width>
 		<height>790</height>
-		<texture>panel_list.png</texture>
+		texturepanel_list.pngpanel_list.png
 		<visible>facadeview.list + Control.IsVisible(50)</visible>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
@@ -38,7 +38,7 @@
 		<posY>252</posY>
 		<width>1903</width>
 		<height>790</height>
-		<texture>panel_thumbs2.png</texture>
+		
 		<visible>[facadeview.smallicons | facadeview.largeicons] + Control.IsVisible(50)</visible>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
@@ -52,7 +52,7 @@
     <posY>279</posY>
     <width>1920</width>
     <height>801</height>
-    <texture>filmstrip_overlay.png</texture>
+    texturefilmstrip_overlay.pngfilmstrip_overlay.png
 		<visible>[facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
@@ -66,7 +66,7 @@
     <posY>958</posY>
     <width>1820</width>
     <height>84</height>
-    <texture>BasicHomeSubBG.png</texture>
+    textureBasicHomeSubBG.pngBasicHomeSubBG.png
 		<visible>[facadeview.filmstrip | facadeview.coverflow] + Control.IsVisible(50)</visible>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>

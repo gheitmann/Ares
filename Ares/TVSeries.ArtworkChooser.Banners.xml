@@ -22,7 +22,7 @@
       <posX>80</posX>
       <posY>462</posY>
       <width>315</width>
-      <font>fontB12</font>
+      <font>font12</font>
       <textcolor>FF00b7ff</textcolor>
       <visible>facadeview.list+Control.IsVisible(50)+!string.equals(#TVSeries.Artwork.RatingCount,)</visible>
       <animation effect="fade" time="250">WindowOpen</animation>

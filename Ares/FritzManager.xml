@@ -169,7 +169,7 @@
     <posY>200</posY>
     <width>500</width>
     <height>96</height>
-    <font>TitanLight14</font>
+    <font>font14</font>
     <label></label>
     <visible>yes</visible>
     <align>center</align>

@@ -131,7 +131,7 @@
       <posY>498</posY>
       <width>108</width>
       <height>63</height>
-      <texture>traktVIP.png</texture>
+      texturetraktVIP.pngtraktVIP.png
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
       <visible>string.equals(#Trakt.User.VIP,true)</visible>

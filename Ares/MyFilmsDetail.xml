@@ -1400,7 +1400,7 @@
       <posY>244</posY>
       <width>34</width>
       <height>34</height>
-      <texture>MyFilms\led_red.png</texture>
+      textureled_red.pngMyFilms\led_red.png
       <keepaspectratio>yes</keepaspectratio>
       <centered>yes</centered>
       <colordiffuse>c0ffffff</colordiffuse>
@@ -1414,7 +1414,7 @@
       <posY>244</posY>
       <width>34</width>
       <height>34</height>
-      <texture>MyFilms\led_green.png</texture>
+      textureled_green.pngMyFilms\led_green.png
       <keepaspectratio>yes</keepaspectratio>
       <centered>yes</centered>
       <colordiffuse>ffffffff</colordiffuse>
@@ -1428,7 +1428,7 @@
       <posY>244</posY>
       <width>34</width>
       <height>34</height>
-      <texture>MyFilms\led_yellow.png</texture>
+      textureled_yellow.pngMyFilms\led_yellow.png
       <keepaspectratio>yes</keepaspectratio>
       <centered>yes</centered>
       <colordiffuse>ffffffff</colordiffuse>
@@ -1442,7 +1442,7 @@
       <posY>244</posY>
       <width>34</width>
       <height>34</height>
-      <texture>MyFilms\led_grey.png</texture>
+      textureled_grey.pngMyFilms\led_grey.png
       <keepaspectratio>yes</keepaspectratio>
       <centered>yes</centered>
       <colordiffuse>ffffffff</colordiffuse>
@@ -1535,7 +1535,7 @@
       <fadetime>1000</fadetime>
       <loop>yes</loop>
       <align>center</align>
-      <valign>center</valign>
+      <valign>middle</valign>
       <randomize>true</randomize>
       <visible>Control.isvisible(45)+Control.HasFocus(10001)</visible>
       <animation effect="fade" time="250">visiblechange</animation>
@@ -1557,7 +1557,7 @@
     <control>
       <type>image</type>
       <description>thumb Logos ID 2001</description>
-      <id>2001</id>
+      <id>0</id>
       <posX>3095</posX>
       <posY>877</posY>
       <width>825</width>
@@ -1571,7 +1571,7 @@
     <control>
       <type>image</type>
       <description>thumb Logos ID 2002</description>
-      <id>2002</id>
+      <id>0</id>
       <posX>3540</posX>
       <posY>882</posY>
       <width>420</width>
@@ -1646,7 +1646,7 @@
   <control>
     <description>compatibility stub: ImgID2012</description>
     <type>image</type>
-    <id>2012</id>
+    <id>0</id>
     <posX>-10</posX>
     <posY>-10</posY>
     <width>1</width>

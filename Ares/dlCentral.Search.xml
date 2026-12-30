@@ -65,7 +65,7 @@
             <posY>1012</posY>
             <width>1920</width>
             <height>70</height>
-            <texture>imagestreamtitle.png</texture>
+            textureimagestreamtitle.pngimagestreamtitle.png
             <animation effect="Fade" time="250">WindowOpen</animation>
             <animation effect="Fade" time="250">WindowClose</animation>
         </control>
@@ -107,7 +107,7 @@
                 <textYOff>3</textYOff>
                 <textYOff2>52</textYOff2>
                 <textYOff3>52</textYOff3>
-                <font>mediastream12c</font>
+                <font>font12</font>
                 <font2>mediastream9c</font2>
                 <font3>mediastream9c</font3>
                 <playedColor>#selectedcolor</playedColor>

@@ -24,7 +24,7 @@
       <control>
         <description>TV device Value</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>210</posY>
         <font>font10</font>
@@ -36,7 +36,7 @@
       <control>
         <description>TV device Value</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>234</posY>
         <font>font10</font>
@@ -48,7 +48,7 @@
       <control>
         <description>TV device Value</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>257</posY>
         <font>font10</font>
@@ -61,7 +61,7 @@
       <control>
         <description>Drive Device Value</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>314</posY>
         <font>font10</font>
@@ -73,7 +73,7 @@
       <control>
         <description>Drive Device Value</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>337</posY>
         <font>font10</font>
@@ -85,7 +85,7 @@
       <control>
         <description>Drive Device Value</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>360</posY>
         <font>font10</font>
@@ -97,7 +97,7 @@
       <control>
         <description>Drive Device Value</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>384</posY>
         <font>font10</font>
@@ -111,7 +111,7 @@
       <control>
         <description>Optical Device Value</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>440</posY>
         <font>font10</font>
@@ -123,7 +123,7 @@
       <control>
         <description>Optical Device Value</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>464</posY>
         <font>font10</font>
@@ -137,7 +137,7 @@
       <control>
         <description>Client Value</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>543</posY>
         <font>font10</font>
@@ -149,7 +149,7 @@
       <control>
         <description>Client Value</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>566</posY>
         <font>font10</font>
@@ -161,7 +161,7 @@
       <control>
         <description>Client Value</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>365</posX>
         <posY>590</posY>
         <font>font10</font>

@@ -15,7 +15,7 @@ This file should contain the details view
       <posY>252</posY>
       <width>1903</width>
       <height>790</height>
-      <texture>panel_thumbs_noinfo.png</texture>
+      texturepanel_thumbs.pngpanel_thumbs_noinfo.png
       <visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10005)</visible>
       <animation effect="fade" time="0">Visible</animation>
       <animation effect="fade" time="0">WindowClose</animation>
@@ -116,7 +116,7 @@ This file should contain the details view
       <posY>346</posY>
       <width>429</width>
       <height>613</height>
-      <texture>list_poster_shadow.png</texture>
+      texturelist_poster_shadow.pnglist_poster_shadow.png
       <visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10005)</visible>
       <animation effect="fade" time="0">Visible</animation>
       <animation effect="fade" time="0">WindowClose</animation>
@@ -144,7 +144,7 @@ This file should contain the details view
       <posY>306</posY>
       <width>114</width>
       <height>114</height>
-      <texture>unwatched_flag_big.png</texture>
+      textureunwatched_flag_big.pngunwatched_flag_big.png
       <visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10005) + !Control.IsVisible(9) + Control.HasThumb(60)+string.equals(#MovingPictures.UserMovieSettings.watched,0)+string.equals(#MovingPictures.UserMovieSettings.Progress,0)</visible>
       <animation effect="fade" time="0">Visible</animation>
       <animation effect="fade" time="0">WindowClose</animation>
@@ -172,7 +172,7 @@ This file should contain the details view
       <posY>306</posY>
       <width>114</width>
       <height>114</height>
-      <texture>watched_flag_big.png</texture>
+      
       <visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10005) + Control.HasThumb(60)+!string.equals(#MovingPictures.UserMovieSettings.Progress,0)</visible>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
@@ -388,7 +388,7 @@ This file should contain the details view
       <posY>852</posY>
       <width>550</width>
       <height>73</height>
-      <texture>logoframe.png</texture>
+      textureLogoFrame.pnglogoframe.png
       <visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10005)</visible>
       <animation effect="fade"
                  time="250">Visible</animation>
@@ -447,7 +447,7 @@ This file should contain the details view
       <posY>423</posY>
       <width>480</width>
       <align>left</align>
-      <font>fontB12</font>
+      <font>font12</font>
       <textcolor>FF00b7ff</textcolor>
       <visible>!Control.IsVisible(50)+!Control.IsVisible(51) + !Control.HasFocus(10001)+ !Control.HasFocus(10002) + !Control.HasFocus(10005) + !string.starts(#MovingPictures.SelectedMovie.score.localized,0)</visible>
       <animation effect="fade"
@@ -787,7 +787,7 @@ This file should contain the details view
       <posX>840</posX>
       <posY>845</posY>
       <width>770</width>
-      <font>TitanLight14</font>
+      <font>font14</font>
       <label>#MovingPictures.SelectedMovie.details_url</label>
       <visible>Control.HasFocus(10002)</visible>
       <animation effect="fade"
@@ -834,7 +834,7 @@ This file should contain the details view
       <height>84</height>
       <posX>52</posX>
       <posY>958</posY>
-      <texture>info_bar.png</texture>
+      
       <visible>Control.HasFocus(10005)</visible>
       <animation effect="fade"
                  time="250">Visible</animation>
@@ -905,7 +905,7 @@ This file should contain the details view
       <posX>419</posX>
       <posY>997</posY>
       <label>#MovingPictures.SelectedMovie.score.localized</label>
-      <font>fontB12</font>
+      <font>font12</font>
       <textcolor>000000</textcolor>
       <visible>Control.HasFocus(10005)</visible>
       <animation effect="fade"

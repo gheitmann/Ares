@@ -113,7 +113,7 @@
     <import>common.facade.music.xml</import>
 	
       <control>
-        <id>1</id>
+        <id>0</id>
         <type>image</type>
         <posX>56</posX>
         <posY>828</posY>
@@ -123,7 +123,7 @@
       </control>
 	  
       <control>
-        <id>1</id>
+        <id>0</id>
         <type>image</type>
         <posX>1261</posX>
         <posY>197</posY>

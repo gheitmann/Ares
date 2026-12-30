@@ -14,7 +14,7 @@
 			<posY>15</posY>
 			<width>1200</width>
 			<height>690</height>
-			<texture>bg_dialog_big.png</texture>
+			texturebg_dialog_big.pngbg_dialog_big.png
 			<animation effect="fade" time="250">WindowClose</animation>
 			<animation effect="fade" time="250">WindowOpen</animation>
 		</control>
@@ -25,7 +25,7 @@
 			<posY>84</posY>
 			<width>1143</width>
 			<height>53</height>
-			<texture>bg_facade_line_nofocus.png</texture>
+			texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 			<colordiffuse>77ffffff</colordiffuse>
 			<animation effect="fade" time="250">WindowClose</animation>
 			<animation effect="fade" time="250">WindowOpen</animation>
@@ -57,12 +57,12 @@
 		<control>
 			<description>Actor Name value</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>474</posX>
 			<posY>65</posY>
 			<width>700</width>
 			<label>#Actor.Name</label>
-			<font>font22</font>
+			<font>font24</font>
 			<textcolor>FFFFFFFF</textcolor>
 			<animation effect="fade" time="250">WindowClose</animation>
 			<animation effect="fade" time="250">WindowOpen</animation>
@@ -72,7 +72,7 @@
 		<!-- 		<control>
 			<description>Born</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>177</posX>
 			<posY>150</posY>
 			<label>686</label>
@@ -82,7 +82,7 @@
 		<control>
 			<description>Date of Birth</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>474</posX>
 			<posY>105</posY>
 			<width>711</width>
@@ -142,7 +142,7 @@
 		<control>
 			<type>image</type>
 			<description>Image logo</description>
-			<id>1</id>
+			<id>0</id>
 			<posX>80</posX>
 			<posY>150</posY>
 			<width>365</width>
@@ -158,7 +158,7 @@
 			<posY>573</posY>
 			<width>1143</width>
 			<height>53</height>
-			<texture>bg_facade_line_nofocus.png</texture>
+			texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 			<colordiffuse>77ffffff</colordiffuse>
 			<animation effect="fade" time="250">WindowClose</animation>
 			<animation effect="fade" time="250">WindowOpen</animation>
