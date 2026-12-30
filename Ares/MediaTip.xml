@@ -190,7 +190,7 @@
     <control>
       <description>report</description>
       <type>textboxscrollup</type>
-      <id>3</id>
+      <id>0</id>
       <posX>80</posX>
       <posY>580</posY>
       <width>1760</width>
