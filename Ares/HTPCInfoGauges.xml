@@ -18,7 +18,7 @@
       <control>
         <description>Processor Gauge Label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>655</posX>
         <posY>159</posY>
         <width>468</width>
@@ -31,7 +31,7 @@
       <control>
         <description>Processor Usage Label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>730</posX>
         <posY>192</posY>
         <width>468</width>
@@ -43,7 +43,7 @@
       <control>
         <description>Processor Usage</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>740</posX>
         <posY>192</posY>
         <width>468</width>
@@ -56,7 +56,7 @@
       <control>
         <description>Processor Core Count Label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>730</posX>
         <posY>215</posY>
         <width>468</width>
@@ -68,7 +68,7 @@
       <control>
         <description>Processor Core Count</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>740</posX>
         <posY>215</posY>
         <width>515</width>
@@ -81,7 +81,7 @@
       <control>
         <description>Processor Usage Gauge Label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>730</posX>
         <posY>238</posY>
         <width>468</width>
@@ -93,7 +93,7 @@
       <control>
         <description>Processor Core Count</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>740</posX>
         <posY>238</posY>
         <width>468</width>
@@ -107,7 +107,7 @@
       <control>
         <description>Memory Gauge Label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>655</posX>
         <posY>287</posY>
         <width>468</width>
@@ -120,7 +120,7 @@
       <control>
         <description>Memory Usage Label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>730</posX>
         <posY>320</posY>
         <width>468</width>
@@ -132,7 +132,7 @@
       <control>
         <description>Memory Usage</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>740</posX>
         <posY>320</posY>
         <width>468</width>
@@ -145,7 +145,7 @@
       <control>
         <description>Pagefile Usage Label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>730</posX>
         <posY>344</posY>
         <width>468</width>
@@ -157,7 +157,7 @@
       <control>
         <description>Pagefile Usage</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>740</posX>
         <posY>344</posY>
         <width>468</width>
@@ -170,7 +170,7 @@
       <control>
         <description>Memory Size Label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>730</posX>
         <posY>367</posY>
         <width>468</width>
@@ -182,7 +182,7 @@
       <control>
         <description>Memory Size</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>740</posX>
         <posY>367</posY>
         <width>468</width>
@@ -207,7 +207,7 @@
     <control>
       <description>Processor Usage Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>379</posX>
       <posY>187</posY>
       <label>#HTPCInfo.TranslationProcessorUsage: #HTPCInfo.ProcessorUsage%</label>
@@ -235,7 +235,7 @@
     <control>
       <description>Processor Core Count Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>379</posX>
       <posY>210</posY>
       <label>#HTPCInfo.TranslationProcessorCore: #HTPCInfo.ProcessorCoresx</label>
@@ -247,7 +247,7 @@
     <control>
       <description>Processor Usage Gauge Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>379</posX>
       <posY>234</posY>
       <label>#HTPCInfo.TranslationProcessorType</label>
@@ -258,7 +258,7 @@
     <control>
       <description>Processor Core Count</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>585</posX>
       <posY>234</posY>
       <label>#HTPCInfo.ProcessorManufacturer</label>
@@ -269,7 +269,7 @@
     <control>
       <description>Processor Actual Values Gauge Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>379</posX>
       <posY>257</posY>
       <label>Temperature</label>
@@ -280,7 +280,7 @@
     <control>
       <description>Processor Actual Values</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>585</posX>
       <posY>257</posY>
       <label>#HTPCInfo.SensorTemperatureCPUPackage</label>
@@ -291,7 +291,7 @@
     <control>
       <description>Processor Actual Values Gauge Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>379</posX>
       <posY>280</posY>
       <label>Voltage</label>
@@ -302,7 +302,7 @@
     <control>
       <description>Processor Actual Values</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>585</posX>
       <posY>280</posY>
       <label>#HTPCInfo.SensorVoltageVCC3V</label>
@@ -313,7 +313,7 @@
     <control>
       <description>Processor Actual Values Gauge Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>379</posX>
       <posY>304</posY>
       <label>Fanspeed</label>
@@ -324,7 +324,7 @@
     <control>
       <description>Processor Actual Values</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>585</posX>
       <posY>304</posY>
       <label>#HTPCInfo.SensorFanCPU</label>
@@ -337,7 +337,7 @@
     <control>
       <description>Progress Bar</description>
       <type>progress</type>
-      <id>1</id>
+      <id>0</id>
       <posX>585</posX>
       <posY>392</posY>
       <width>187</width>
@@ -355,7 +355,7 @@
     <control>
       <description>Memory Usage Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>379</posX>
       <posY>412</posY>
       <label>#HTPCInfo.TranslationMemoryUsage: #HTPCInfo.MemoryPercentUsed% (#HTPCInfo.MemoryAvailable #HTPCInfo.TranslationFree)</label>
@@ -367,7 +367,7 @@
     <control>
       <description>Pagefile Usage Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>379</posX>
       <posY>435</posY>
       <label>#HTPCInfo.TranslationMemoryPagefileUsage: #HTPCInfo.PagefileUsed%</label>
@@ -379,7 +379,7 @@
     <control>
       <description>Memory Size Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>379</posX>
       <posY>459</posY>
       <label>#HTPCInfo.TranslationMemorySize</label>
@@ -390,7 +390,7 @@
     <control>
       <description>Memory Size</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>585</posX>
       <posY>459</posY>
       <label>#HTPCInfo.MemoryPhysical</label>
@@ -416,7 +416,7 @@
     <control>
       <description>Drive C Usage Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>843</posX>
       <posY>201</posY>
       <label>#HTPCInfo.Drive1Name #HTPCInfo.Drive1Size</label>
@@ -427,7 +427,7 @@
     <control>
       <description>Drive C Usage</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>843</posX>
       <posY>224</posY>
       <label>#HTPCInfo.Drive1PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive1FreeSpace #HTPCInfo.TranslationFree)</label>
@@ -438,7 +438,7 @@
     <control>
       <description>Progress Bar</description>
       <type>progress</type>
-      <id>1</id>
+      <id>0</id>
       <posX>843</posX>
       <posY>254</posY>
       <width>187</width>
@@ -457,7 +457,7 @@
     <control>
       <description>Drive D Usage Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>843</posX>
       <posY>314</posY>
       <label>#HTPCInfo.Drive2Name #HTPCInfo.Drive2Size</label>
@@ -468,7 +468,7 @@
     <control>
       <description>Drive D Usage</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>843</posX>
       <posY>337</posY>
       <label>#HTPCInfo.Drive2PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive2FreeSpace #HTPCInfo.TranslationFree)</label>
@@ -479,7 +479,7 @@
     <control>
       <description>Progress Bar</description>
       <type>progress</type>
-      <id>1</id>
+      <id>0</id>
       <posX>843</posX>
       <posY>367</posY>
       <width>187</width>
@@ -498,7 +498,7 @@
     <control>
       <description>Drive E Usage Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>843</posX>
       <posY>426</posY>
       <label>#HTPCInfo.Drive3Name #HTPCInfo.Drive3Size</label>
@@ -509,7 +509,7 @@
     <control>
       <description>Drive E Usage</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>843</posX>
       <posY>450</posY>
       <label>#HTPCInfo.Drive3PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive3FreeSpace #HTPCInfo.TranslationFree)</label>
@@ -520,7 +520,7 @@
     <control>
       <description>Progress Bar</description>
       <type>progress</type>
-      <id>1</id>
+      <id>0</id>
       <posX>843</posX>
       <posY>480</posY>
       <width>187</width>
@@ -539,7 +539,7 @@
     <control>
       <description>Drive F Usage Label</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>843</posX>
       <posY>538</posY>
       <label>#HTPCInfo.Drive4Name #HTPCInfo.Drive4Size</label>
@@ -550,7 +550,7 @@
     <control>
       <description>Drive F Usage</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>843</posX>
       <posY>562</posY>
       <label>#HTPCInfo.Drive4PercentUsedSpace% #HTPCInfo.TranslationUsed (#HTPCInfo.Drive4FreeSpace #HTPCInfo.TranslationFree)</label>
@@ -561,7 +561,7 @@
     <control>
       <description>Progress Bar</description>
       <type>progress</type>
-      <id>1</id>
+      <id>0</id>
       <posX>843</posX>
       <posY>592</posY>
       <width>187</width>
