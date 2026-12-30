@@ -2,7 +2,7 @@
 <!--version="1.0" encoding="utf-8" standalone="yes"-->
 <window>
   <id>557316</id>
-  <defaultcontrol>10</defaultcontrol>
+  <defaultcontrol>0</defaultcontrol>
   <allowoverlay>no</allowoverlay>
   <controls>
     <control>

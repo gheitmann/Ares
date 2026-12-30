@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <window>
 	<id>7990</id>
-	<defaultcontrol>10101</defaultcontrol>
+	<defaultcontrol>0</defaultcontrol>
 	<allowoverlay>player.hasmedia+!facadeview.filmstrip</allowoverlay>
 	<define>#header.background:hover_Films.png</define>
 	<define>#header.label:Filme</define>
