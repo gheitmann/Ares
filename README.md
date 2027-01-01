@@ -1,5 +1,13 @@
 # Ares for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://github.com/Mediaportal-Plugin-Team/Ares
+- Original author(s): Wizard123
+- Licence: No licence file in the repository; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Ares is a skin for MediaPortal with a tile based BasicHome (TV Guide, Moving
 Pictures, TV Shows, Music, Recorded TV tiles), multiple themes (default, Apollo,
 ...) and its own process plugin **AresPlugin**, which builds the plugin tile list
