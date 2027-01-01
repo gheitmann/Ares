@@ -21,8 +21,8 @@ author Wizard123).
 
 | Item | Value |
 |---|---|
-| Version | **1.4.3.0** (upstream skin 1.4.0.0, theme default) |
-| Package | `dist/Ares-1.4.3.0-MP139.mpe1` - 2606 payload files, 104.4 MB |
+| Version | **1.4.12.1** (upstream skin 1.4.0.0, theme default) |
+| Package | `dist/Ares-1.4.12.1-MP139.mpe1` - 2607 payload files, 104,448,521 bytes |
 | Skin | `%Skin%\Ares` (571 XML, 1996 images, themes, sounds) |
 | Plugin | `%Plugins%\process\AresPlugin.dll` - AnyCPU, rebuilt |
 | Fonts | `%Fonts%\AvalonTypeLight.ttf`, `HELN.TTF`, `HindVadodara-SemiBold.ttf`, `MediaPortalDefault.ttf` |
